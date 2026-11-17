@@ -176,6 +176,7 @@ li{margin:3px 0}
 
 
 
+
 <style id="fx-tools-style">
 /* 阅读工具样式：搜索 / 标注 / 工具按钮组 */
 .fx-tools{position:fixed;right:26px;bottom:26px;z-index:70;display:flex;
@@ -656,5 +657,17 @@ li{margin:3px 0}
 })();
 
 </script>
+
+<style id="fx-back-style">
+.fx-back{position:fixed;left:16px;top:14px;z-index:66;display:inline-flex;
+ align-items:center;gap:6px;padding:7px 13px;border-radius:999px;
+ background:rgba(255,255,255,.94);border:1px solid #e3e7ee;color:#1f5fa8;
+ font:600 13.5px/1 -apple-system,"Segoe UI","Microsoft YaHei",sans-serif;
+ text-decoration:none;box-shadow:0 6px 18px -8px rgba(16,24,40,.4);
+ backdrop-filter:blur(6px);transition:.15s}
+.fx-back:hover{transform:translateY(-1px);border-color:#c9d8ea;background:#fff}
+@media print{.fx-back{display:none!important}}
+</style>
+<a class="fx-back" id="fx-back" href="./index.html">← 数字集成电路设计</a>
 </body>
 </html>
