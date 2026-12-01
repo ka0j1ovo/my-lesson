@@ -1,4 +1,4 @@
-# my-lesson · 课程精讲讲义
+﻿# my-lesson · 课程精讲讲义
 
 三门课的课堂笔记，逐页提炼课件、补齐推导、统一排版。每章都是**单文件 HTML**：样式、目录、插图、PPT 原页全内嵌，可离线阅读、可直接打印——正文讲到哪，对应的 PPT 原页就附在那一节末尾，不用再翻课件。
 
@@ -8,16 +8,16 @@
 
 | 课程 | 章节 | 目录 |
 |---|---|---|
-| 信号与系统 | 第 1–2 章 | [`signals-systems/`](signals-systems/) |
-| 半导体器件物理 | 第 1–4 章 | [`semiconductor-physics/`](semiconductor-physics/) |
+| 信号与系统 | 第 1、2、4 章 | [`signals-systems/`](signals-systems/) |
+| 半导体器件物理 | 第 1–5 章（含双极型晶体管） | [`semiconductor-physics/`](semiconductor-physics/) |
 | 数字集成电路设计 | 第 3–7、10–12 章 | [`digital-ic/`](digital-ic/) |
 
 ## 目录结构
 
 ```
 index.html                    首页（三门课）
-├─ signals-systems/index.html        课程目录 → 第 1、2 章
-├─ semiconductor-physics/index.html  课程目录 → 第 1–4 章
+├─ signals-systems/index.html        课程目录 → 第 1、2、4 章
+├─ semiconductor-physics/index.html  课程目录 → 第 1–5 章
 ├─ digital-ic/index.html             课程目录 → 第 3–7、10–12 章
 ├─ pdf/<课程>/                        原始课件（构建用，不发布）
 └─ _build/                            构建脚本、内容模块、渲染缓存
